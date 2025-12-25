@@ -1,0 +1,36 @@
+/* Estilos para la página de Engines */
+
+/* Cambiar el color de todos los títulos y subtítulos a negro */
+.engines-container h1,
+.engines-container h2,
+.engines-container h3,
+.engines-container [class*="awsui_header"] h1,
+.engines-container [class*="awsui_header"] h2,
+.engines-container [class*="awsui_header"] h3,
+.engines-container header h1,
+.engines-container header h2,
+.engines-container header h3,
+.engines-container [class*="awsui-h1-sticky"] {
+  color: #000000 !important;
+}
+
+/* Asegurar que el texto del header sea negro */
+.engines-container header[class*="awsui"],
+.engines-container header[class*="awsui"] * {
+  color: #000000 !important;
+}
+
+/* Estilos específicos para variant awsui-h1-sticky */
+.engines-container header[data-variant="awsui-h1-sticky"],
+.engines-container header[data-variant="awsui-h1-sticky"] h1 {
+  color: #000000 !important;
+}
+
+/* Cambiar el color de los títulos de las cards a negro */
+.engines-container [class*="awsui_header"] div,
+.engines-container [class*="awsui_card"] header,
+.engines-container [class*="awsui_card"] h1,
+.engines-container [class*="awsui_card"] h2,
+.engines-container [class*="awsui_card"] h3 {
+  color: #000000 !important;
+}

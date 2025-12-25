@@ -1,0 +1,451 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --app-color-scheme: light;
+  color-scheme: var(--app-color-scheme);
+}
+
+html,
+body,
+#root,
+div[data-amplify-authenticator],
+div[data-amplify-theme] {
+  height: 100%;
+}
+
+body {
+  background-color: #ffffff;
+  overflow-y: scroll;
+}
+
+body.awsui-dark-mode {
+  background-color: #0e1b2a;
+}
+
+.matrix-table {
+  border: 1px solid #d6d6d6;
+  border-radius: 2px;
+  border-collapse: collapse;
+  font-size: 1.1rem;
+
+  th {
+    border: 1px solid #d6d6d6;
+  }
+
+  td {
+    border: 1px solid #d6d6d6;
+    padding: 10px;
+  }
+}
+
+.awsui-dark-mode {
+  .matrix-table {
+    border: 1px solid rgb(95, 107, 122);
+
+    th {
+      border: 1px solid rgb(95, 107, 122);
+    }
+
+    td {
+      border: 1px solid rgb(95, 107, 122);
+      padding: 12px;
+    }
+  }
+}
+
+.jsonContainer {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1em;
+  background-color: #0e1b2ac3;
+}
+
+.jsonStrings {
+  color: rgb(74, 234, 167);
+}
+
+.jsonNumbers {
+  color: rgb(255, 223, 60);
+}
+
+.jsonBool {
+  color: rgb(252, 178, 250);
+  font-weight: 600;
+}
+
+.jsonNull {
+  color: rgb(74, 205, 234);
+  font-weight: 600;
+}
+
+/* Centrar correctamente el botón hamburger */
+button[class*="awsui_navigation-toggle"] {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Centrar el contenido SVG dentro del botón hamburger */
+button[class*="awsui_navigation-toggle"] > span:first-child {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Centrar correctamente el botón de herramientas (ícono "i") */
+button[class*="awsui_tools-toggle"] {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Centrar el contenido SVG dentro del botón de herramientas */
+button[class*="awsui_tools-toggle"] > span:first-child {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Cambiar el color del header "Configuration" a negro */
+div[class*="awsui_header"] h2,
+div[class*="modal"] h2,
+[class*="awsui_modal"] [class*="awsui_header"],
+[class*="awsui_header--text"] {
+  color: #000000 !important;
+}
+
+/* Selector más específico para el título del modal */
+.awsui-context-content-header > h2,
+div[role="dialog"] header h2,
+div[role="dialog"] > div > div > div > h2 {
+  color: #000000 !important;
+}
+
+/* Asegurar que funcione en modo oscuro también */
+body.awsui-dark-mode {
+  div[class*="awsui_header"] h2,
+  div[class*="modal"] h2,
+  [class*="awsui_modal"] [class*="awsui_header"],
+  div[role="dialog"] header h2,
+  div[role="dialog"] > div > div > div > h2 {
+    color: #000000 !important;
+  }
+}
+
+/* Personalización de los botones de feedback del chat */
+/* Eliminar el fondo de color del ButtonGroup y toolbar */
+div[class*="awsui_root"][role="toolbar"],
+div[class*="awsui_button-group"],
+div[role="toolbar"][aria-label="Chat actions"] {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Asegurar que los grupos internos tampoco tengan fondo */
+div[class*="awsui_group"],
+div[role="group"][aria-label="Feedback"],
+div[role="group"][aria-label="Actions"] {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Eliminar cualquier borde o sombra */
+div[role="toolbar"][aria-label="Chat actions"] {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Personalizar los botones individuales */
+button[class*="awsui_button-group-item"],
+button[data-testid="thumbs-up"],
+button[data-testid="thumbs-down"],
+button[data-testid="copy"] {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Cambiar el color de los iconos SVG a #014559 */
+button[data-testid="thumbs-up"] svg,
+button[data-testid="thumbs-down"] svg,
+button[data-testid="copy"] svg,
+button[class*="awsui_button-group-item"] svg {
+  stroke: #014559 !important;
+  fill: none !important;
+}
+
+/* Color para los iconos de Add images, Add videos, etc. */
+button[data-itemid="images"] svg,
+button[data-itemid="videos"] svg,
+button[data-itemid="documents"] svg {
+  stroke: #014559 !important;
+  fill: none !important;
+}
+
+button[data-itemid="images"] svg rect,
+button[data-itemid="images"] svg circle,
+button[data-itemid="images"] svg polyline,
+button[data-itemid="videos"] svg rect,
+button[data-itemid="videos"] svg path {
+  stroke: #014559 !important;
+  fill: none !important;
+}
+
+/* Personalizar botón de enviar - fondo transparente e ícono guinda */
+div[class*="awsui_button"] button[class*="awsui_action-button"],
+button[class*="awsui_action-button"],
+button.awsui_action-button_55fkh_1cygr_351,
+button.awsui_action-button_nr3gs_n93je_13 {
+  background-color: transparent !important;
+  background-image: none !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Contenedor del botón también transparente */
+div.awsui_button_55fkh_1cygr_346 {
+  background-color: transparent !important;
+  background: none !important;
+}
+
+/* Ícono del botón de enviar en color guinda - IGUAL que los otros iconos */
+button[class*="awsui_action-button"] svg {
+  stroke: #014559 !important;
+  fill: none !important;
+}
+
+button[class*="awsui_action-button"] svg path {
+  stroke: #014559 !important;
+  fill: none !important;
+}
+
+/* Color para los iconos cuando están seleccionados (filled) */
+button[data-testid="thumbs-up"] svg path,
+button[data-testid="thumbs-down"] svg path,
+button[data-testid="copy"] svg path,
+button[class*="awsui_button-group-item"] svg path {
+  stroke: #014559 !important;
+}
+
+/* Opcional: Personalizar el color de los botones al hacer hover */
+button[class*="awsui_button-group-item"]:hover,
+button[data-testid="thumbs-up"]:hover,
+button[data-testid="thumbs-down"]:hover,
+button[data-testid="copy"]:hover {
+  background-color: rgba(80, 6, 43, 0.1) !important;
+  background: rgba(80, 6, 43, 0.1) !important;
+}
+
+/* Color más intenso en hover para los iconos */
+button[data-testid="thumbs-up"]:hover svg,
+button[data-testid="thumbs-down"]:hover svg,
+button[data-testid="copy"]:hover svg,
+button[class*="awsui_button-group-item"]:hover svg {
+  stroke: #014559 !important;
+}
+
+/* Para modo oscuro */
+body.awsui-dark-mode {
+  button[class*="awsui_button-group-item"]:hover,
+  button[data-testid="thumbs-up"]:hover,
+  button[data-testid="thumbs-down"]:hover,
+  button[data-testid="copy"]:hover {
+    background-color: rgba(80, 6, 43, 0.2) !important;
+    background: rgba(80, 6, 43, 0.2) !important;
+  }
+
+  /* Mantener el color de los iconos en modo oscuro */
+  button[data-testid="thumbs-up"] svg,
+  button[data-testid="thumbs-down"] svg,
+  button[data-testid="copy"] svg,
+  button[class*="awsui_button-group-item"] svg {
+    stroke: #014559 !important;
+  }
+}
+
+/* Personalización de los selectores (dropdowns) en el chat */
+/* Selectores de modelo y workspace - fondo transparente y texto guinda */
+
+/* Todos los botones de select */
+button[class*="button"][class*="dropdown"],
+button[aria-haspopup="listbox"],
+div[class*="awsui"] button[class*="trigger"] {
+  background-color: transparent !important;
+  background: transparent !important;
+  border-color: #014559 !important;
+  color: #014559 !important;
+}
+
+/* FORZAR color en TODOS los textos dentro de los selectores */
+button[aria-haspopup="listbox"],
+button[aria-haspopup="listbox"] *,
+button[class*="trigger"],
+button[class*="trigger"] *,
+button[class*="dropdown"],
+button[class*="dropdown"] * {
+  color: #014559 !important;
+}
+
+/* Texto dentro de los selectores */
+button[aria-haspopup="listbox"] > span,
+button[class*="trigger"] > span,
+[class*="button-trigger__wrapper"] {
+  color: #014559 !important;
+}
+
+/* Placeholder de los selectores */
+[class*="awsui"][class*="placeholder"],
+button[aria-haspopup="listbox"] [class*="placeholder"],
+[class*="select"][class*="placeholder"] {
+  color: #014559 !important;
+}
+
+/* Selector específico para el placeholder "Select a model" */
+span[class*="awsui_placeholder"],
+span[class*="awsui_trigger"],
+span[id*="trigger-content"] {
+  color: #014559 !important;
+}
+
+/* Placeholder específico para "Select a model" y otros placeholders */
+span.awsui_placeholder_dwuol_etz7p_145,
+span[class*="placeholder"][class*="trigger"],
+button[class*="button-trigger"] span[class*="placeholder"] {
+  color: #014559 !important;
+  opacity: 1 !important;
+}
+
+/* Forzar color en todos los elementos span dentro del select */
+button[aria-haspopup="listbox"] span[class*="awsui"],
+button[aria-haspopup="listbox"] span {
+  color: #014559 !important;
+}
+
+/* Estilos específicos para el trigger del select */
+[class*="awsui_button-trigger"] span,
+[class*="awsui_trigger"] span,
+button[class*="awsui_button"][class*="dropdown"] span {
+  color: #014559 !important;
+}
+
+/* Iconos de dropdown (flechitas) */
+button[aria-haspopup="listbox"] svg,
+button[class*="trigger"] svg {
+  fill: #014559 !important;
+  stroke: #014559 !important;
+}
+
+/* Personalización específica para modo oscuro en selectores */
+body.awsui-dark-mode {
+  button[class*="button"][class*="dropdown"],
+  button[aria-haspopup="listbox"],
+  div[class*="awsui"] button[class*="trigger"] {
+    background-color: transparent !important;
+    background: transparent !important;
+    border-color: #014559 !important;
+    color: #014559 !important;
+  }
+
+  /* FORZAR color en TODOS los textos dentro de los selectores en modo oscuro */
+  button[aria-haspopup="listbox"],
+  button[aria-haspopup="listbox"] *,
+  button[class*="trigger"],
+  button[class*="trigger"] *,
+  button[class*="dropdown"],
+  button[class*="dropdown"] * {
+    color: #014559 !important;
+  }
+
+  button[aria-haspopup="listbox"] > span,
+  button[class*="trigger"] > span,
+  [class*="button-trigger__wrapper"] {
+    color: #014559 !important;
+  }
+
+  /* Placeholder de los selectores en modo oscuro */
+  [class*="awsui"][class*="placeholder"],
+  button[aria-haspopup="listbox"] [class*="placeholder"],
+  [class*="select"][class*="placeholder"] {
+    color: #014559 !important;
+  }
+
+  /* Selector específico para el placeholder "Select a model" en modo oscuro */
+  span[class*="awsui_placeholder"],
+  span[class*="awsui_trigger"],
+  span[id*="trigger-content"] {
+    color: #014559 !important;
+  }
+
+  /* Placeholder específico para "Select a model" y otros placeholders en modo oscuro */
+  span.awsui_placeholder_dwuol_etz7p_145,
+  span[class*="placeholder"][class*="trigger"],
+  button[class*="button-trigger"] span[class*="placeholder"] {
+    color: #014559 !important;
+    opacity: 1 !important;
+  }
+
+  /* Forzar color en todos los elementos span dentro del select en modo oscuro */
+  button[aria-haspopup="listbox"] span[class*="awsui"],
+  button[aria-haspopup="listbox"] span {
+    color: #014559 !important;
+  }
+
+  /* Estilos específicos para el trigger del select en modo oscuro */
+  [class*="awsui_button-trigger"] span,
+  [class*="awsui_trigger"] span,
+  button[class*="awsui_button"][class*="dropdown"] span {
+    color: #014559 !important;
+  }
+
+  button[aria-haspopup="listbox"] svg,
+  button[class*="trigger"] svg {
+    fill: #014559 !important;
+    stroke: #014559 !important;
+  }
+}
+
+/* Personalización del dropdown del menú de usuario */
+/* Fondo blanco para el dropdown del usuario */
+div[class*="awsui_dropdown"][class*="awsui-context-top-navigation"],
+div[class*="awsui_dropdown-content-wrapper"],
+div[class*="awsui_dropdown-content"] {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+}
+
+/* Email del usuario en color guinda */
+div[class*="awsui_header"] span[class*="awsui_description"],
+span[class*="awsui_description"] {
+  color: #014559 !important;
+}
+
+/* Opción "Sign out" en color guinda */
+li[data-testid="signout"] span[class*="awsui_menu-item"],
+span[class*="awsui_menu-item"],
+li[class*="awsui_item-element"] span,
+li[role="presentation"] span {
+  color: #014559 !important;
+}
+
+/* Selectores específicos para el menú item "Sign out" */
+span.awsui_menu-item_93a1u_1tevh_187,
+span.awsui_menu-item_q2oen_w271r_6,
+li[data-testid="signout"] span {
+  color: #014559 !important;
+}
+
+/* Hover en las opciones del menú */
+li[class*="awsui_highlighted"] span[class*="awsui_menu-item"],
+li[class*="awsui_is-focused"] span[class*="awsui_menu-item"],
+li[class*="awsui_highlighted"],
+li[class*="awsui_is-focused"] {
+  background-color: rgba(80, 6, 43, 0.1) !important;
+  color: #014559 !important;
+}
+
+/* Asegurar que el texto sea visible */
+ul[class*="awsui_options-list"] li span,
+ul.awsui_options-list_19gcf_g3hbn_145 li span {
+  color: #014559 !important;
+}

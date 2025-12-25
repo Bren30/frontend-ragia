@@ -1,0 +1,14 @@
+/* Estilos para la página de Semantic Search */
+
+/* Cambiar el color del título "Semantic Search" a negro */
+.semantic-search-container h1,
+.semantic-search-container [class*="awsui_header"] h1,
+.semantic-search-container header h1 {
+  color: #000000 !important;
+}
+
+/* Asegurar que el texto del header sea negro */
+.semantic-search-container header[class*="awsui"],
+.semantic-search-container header[class*="awsui"] * {
+  color: #000000 !important;
+}

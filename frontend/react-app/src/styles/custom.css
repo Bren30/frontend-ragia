@@ -1,0 +1,17 @@
+/* Cambiar color del encabezado del workspace */
+.awsui_heading-text_2qdw9_1rn64_398 {
+  color: #000000 !important;
+}
+
+/* O más específico */
+h1.awsui_heading-variant-h1_2qdw9_1rn64_382
+  .awsui_heading-text_2qdw9_1rn64_398 {
+  color: #000000 !important;
+}
+
+<Header
+  variant="h1"
+  description="..."
+>
+  <span style={{ color: '#000000' }}>Test_workspace_opensearch</span>
+</Header>

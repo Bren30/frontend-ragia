@@ -1,0 +1,65 @@
+/* Estilos para la página de Dashboard */
+
+/* Cambiar el color del título "Dashboard" y "Statistics" a negro */
+.dashboard-container h1,
+.dashboard-container h2,
+.dashboard-container [class*="awsui_header"] h1,
+.dashboard-container [class*="awsui_header"] h2,
+.dashboard-container header h1,
+.dashboard-container header h2 {
+  color: #000000 !important;
+}
+
+/* Asegurar que todos los headers sean negros */
+.dashboard-container header[class*="awsui"],
+.dashboard-container header[class*="awsui"] * {
+  color: #000000 !important;
+}
+
+/* Estilos específicos para variant h2 */
+.dashboard-container header[data-variant="h2"],
+.dashboard-container header[data-variant="h2"] h2 {
+  color: #000000 !important;
+}
+
+/* Redondear los bordes del botón dropdown "Add data" con las clases específicas */
+button[class*="awsui_trigger-button"],
+button.awsui_trigger-button_sne0l_ulg38_206,
+button[class*="awsui_test-utils-button-trigger"] {
+  border-radius: 25px !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  padding: 10px 20px !important;
+  border-width: 2px !important;
+  border-style: solid !important;
+}
+
+/* Texto del botón "Add data" en blanco */
+button[class*="awsui_trigger-button"] span[class*="awsui_label"],
+button[class*="awsui_trigger-button"] span[class*="awsui_content"] {
+  color: #ffffff !important;
+}
+
+/* Icono del botón "Add data" en blanco y visible */
+button[class*="awsui_trigger-button"] svg,
+button[class*="awsui_trigger-button"] span[class*="awsui_icon"] svg {
+  fill: #ffffff !important;
+}
+
+/* Asegurar que el ícono de flecha sea visible */
+button[class*="awsui_trigger-button"] span[class*="awsui_icon"],
+button[class*="awsui_trigger-button"] span[class*="icon-right"] {
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Asegurar que todos los botones dropdown tengan bordes redondeados y colores blancos */
+[class*="awsui_button-dropdown"] button[class*="awsui_trigger"],
+.awsui_trigger-button_sne0l_ulg38_206 {
+  border-radius: 25px !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  border-width: 2px !important;
+  border-style: solid !important;
+}

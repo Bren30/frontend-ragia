@@ -1,0 +1,25 @@
+.workspaces-container {
+  padding: 12px;
+}
+
+.chat-window {
+  min-height: 240px;
+  max-height: 420px;
+  overflow-y: auto;
+  border: 1px solid #d5dbdb;
+  border-radius: 8px;
+  padding: 12px;
+  background: #f8f9f9;
+}
+
+.bubble {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e3e6e8;
+  background: white;
+}
+
+.bubble-user {
+  background: #dceafe;
+}

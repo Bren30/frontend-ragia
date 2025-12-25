@@ -1,0 +1,7 @@
+schema: ../../infrastructure/schema/workspaces.graphql
+documents: src/graphql/**/*.ts
+generates:
+  src/API.ts:
+    plugins:
+      - typescript
+      - typescript-operations

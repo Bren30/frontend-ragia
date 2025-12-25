@@ -1,0 +1,30 @@
+/* Estilos para la página de Embeddings */
+
+/* Cambiar el color de todos los títulos y subtítulos a negro */
+.embeddings-container h1,
+.embeddings-container h2,
+.embeddings-container h3,
+.embeddings-container [class*="awsui_header"] h1,
+.embeddings-container [class*="awsui_header"] h2,
+.embeddings-container [class*="awsui_header"] h3,
+.embeddings-container header h1,
+.embeddings-container header h2,
+.embeddings-container header h3 {
+  color: #000000 !important;
+}
+
+/* Asegurar que el texto del header sea negro */
+.embeddings-container header[class*="awsui"],
+.embeddings-container header[class*="awsui"] * {
+  color: #000000 !important;
+}
+
+/* Estilos específicos para diferentes variantes de header */
+.embeddings-container header[data-variant="h1"],
+.embeddings-container header[data-variant="h1"] h1,
+.embeddings-container header[data-variant="h2"],
+.embeddings-container header[data-variant="h2"] h2,
+.embeddings-container header[data-variant="h3"],
+.embeddings-container header[data-variant="h3"] h3 {
+  color: #000000 !important;
+}

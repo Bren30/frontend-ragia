@@ -1,0 +1,82 @@
+/* Estilos para el header del Dashboard */
+
+/* Ocultar el contenedor rectangular de fondo del button-dropdown */
+.rounded-dropdown div[class*="awsui_button-dropdown"],
+.rounded-dropdown div[class*="awsui_dropdown-trigger"] {
+  background: #014559 !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 25px !important;
+}
+
+/* Estilizar el botón dropdown "Add data" igual que "Semantic search" */
+.rounded-dropdown button[class*="awsui_trigger-button"],
+.rounded-dropdown button[class*="awsui_button"] {
+  border-radius: 25px !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  background-color: #014559 !important;
+  background: #014559 !important;
+  padding: 4px 18px !important;
+  border-width: 2px !important;
+  border-style: solid !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 0 0 0 rgba(255, 255, 255, 0) !important;
+  height: auto !important;
+  min-height: 28px !important;
+  line-height: 1.4 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Hover effect para el botón "Add data" */
+.rounded-dropdown button[class*="awsui_trigger-button"]:hover,
+.rounded-dropdown button[class*="awsui_button"]:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Active/pressed state */
+.rounded-dropdown button[class*="awsui_trigger-button"]:active,
+.rounded-dropdown button[class*="awsui_button"]:active {
+  transform: translateY(0) !important;
+}
+
+/* Asegurar que el botón tenga bordes completamente redondeados */
+.rounded-dropdown [class*="awsui_trigger-button"] {
+  border-radius: 25px !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* Texto del botón "Add data" en blanco */
+.rounded-dropdown button span[class*="awsui_label"],
+.rounded-dropdown button span[class*="awsui_content"] {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Icono del botón "Add data" en blanco */
+.rounded-dropdown button svg,
+.rounded-dropdown button svg path,
+.rounded-dropdown span[class*="awsui_icon"] svg,
+.rounded-dropdown span[class*="awsui_icon"] svg path,
+.rounded-dropdown [class*="awsui_icon"] svg,
+.rounded-dropdown [class*="awsui_icon"] svg path {
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+  color: #ffffff !important;
+  transition: transform 0.2s ease !important;
+}
+
+/* Rotar el ícono cuando el dropdown está abierto */
+.rounded-dropdown button[aria-expanded="true"] svg {
+  transform: rotate(180deg) !important;
+}

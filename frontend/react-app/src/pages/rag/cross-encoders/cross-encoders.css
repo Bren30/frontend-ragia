@@ -1,0 +1,26 @@
+/* Estilos específicos para el módulo de Cross-encoders */
+/* SOLO para los 4 títulos específicos */
+
+/* Título principal "Cross-Encoders (Re-ranking)" */
+.cross-encoders-page h1,
+.cross-encoders-page header > h1,
+.cross-encoders-page div[class*="awsui_root"] h1 {
+  color: #000000 !important;
+}
+
+/* Headers de contenedores: "Model", "Input", "Passages" */
+.cross-encoders-page h2,
+.cross-encoders-page header > h2,
+.cross-encoders-page div[class*="awsui_root"] h2 {
+  color: #000000 !important;
+}
+
+/* Modo oscuro */
+body.awsui-dark-mode .cross-encoders-page h1,
+body.awsui-dark-mode .cross-encoders-page header > h1,
+body.awsui-dark-mode .cross-encoders-page div[class*="awsui_root"] h1,
+body.awsui-dark-mode .cross-encoders-page h2,
+body.awsui-dark-mode .cross-encoders-page header > h2,
+body.awsui-dark-mode .cross-encoders-page div[class*="awsui_root"] h2 {
+  color: #000000 !important;
+}

@@ -1,0 +1,78 @@
+/* Estilos para la página de bienvenida */
+.welcome-header {
+  color: #014559 !important;
+  font-size: 12rem !important;
+  font-weight: 800 !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center !important;
+  margin-bottom: 0 !important;
+  letter-spacing: -2px !important;
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  line-height: 1 !important;
+}
+
+/* Asegurarse que el texto dentro del header sea igual de grande */
+.welcome-header h1,
+.welcome-header span {
+  font-size: inherit !important;
+  color: #014559 !important;
+  font-weight: inherit !important;
+}
+
+.welcome-container {
+  background-color: #ffffff;
+  padding: 4rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 2.5rem !important;
+  min-width: 600px !important;
+}
+
+.welcome-container:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Asegurarse que los elementos del header sean visibles */
+.welcome-header h1,
+.welcome-header span,
+.welcome-header div {
+  color: #014559 !important;
+}
+
+/* Estilo para el botón */
+.welcome-button {
+  background-color: #014559 !important;
+  border-color: #014559 !important;
+  color: white !important;
+  font-size: 1.2rem !important;
+  padding: 12px 32px !important;
+  transition: all 0.2s ease !important;
+}
+
+.welcome-button:hover {
+  background-color: #3d051f !important;
+  border-color: #3d051f !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(80, 6, 43, 0.2);
+}
+
+.welcome-button span {
+  color: white !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: inline-block !important;
+}
+
+/* Asegurarse que el icono del botón también sea blanco */
+.welcome-button svg path {
+  fill: white !important;
+  stroke: white !important;
+}

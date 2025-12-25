@@ -1,0 +1,13 @@
+cdk.out/
+dist/
+screenshoots/
+artifacts/layers/
+node_modules/
+frontend/react-app/public/aws-exports.json
+frontend/react-app/.cache
+__pycache__/
+.DS_Store
+.venv
+*.pyc
+*.pyo
+cdk.context.json

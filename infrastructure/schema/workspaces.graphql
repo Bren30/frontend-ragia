@@ -1,0 +1,162 @@
+type Workspace {
+  workspace_id: ID!
+  name: String
+  language: String
+  metric: String
+  hybrid: Boolean
+  chunk_size: Int
+  chunk_overlap: Int
+  vector_store: String
+}
+
+type Query {
+  listWorkspaces: [Workspace!]!
+  listDocuments(workspace_id: ID!): [Document!]!
+  getWorkspace(workspace_id: ID!): Workspace
+  listSessions: [Session!]!
+  getSession(session_id: ID!): Session
+  getUploadFileURL(input: GetUploadFileURLInput!): UploadFileURLResponse
+  getFileURL(input: GetFileURLInput!): FileURLResponse
+}
+
+input CreateWorkspaceInput {
+  workspace_id: ID!
+  name: String
+  language: String
+  metric: String
+  hybrid: Boolean
+  chunk_size: Int
+  chunk_overlap: Int
+  vector_store: String
+}
+
+type Mutation {
+  createWorkspace(input: CreateWorkspaceInput!): Workspace
+  presignUpload(input: PresignUploadInput!): PresignUploadResponse
+  startReindex(input: StartReindexInput!): StartReindexResponse
+  runChat(input: RunChatInput!): RunChatResponse
+  deleteWorkspace(workspace_id: ID!): Boolean
+  deleteDocument(workspace_id: ID!, document_id: ID!): Boolean
+  createSession(input: CreateSessionInput!): Session
+  deleteSession(session_id: ID!): DeleteResult
+  deleteUserSessions: [DeleteResult!]!
+  publishMessage(input: PublishMessageInput!): Message @aws_iam
+}
+
+input PresignUploadInput {
+  workspace_id: ID!
+  filename: String!
+}
+
+type PresignUploadResponse {
+  uploadUrl: String!
+  bucket: String!
+  key: String!
+}
+
+input StartReindexInput {
+  workspace_id: ID!
+  documents: [DocumentInput!]
+}
+
+input DocumentInput {
+  workspace_id: ID
+  key: String
+  bucket: String
+  messageId: String
+}
+
+type StartReindexResponse {
+  started: Boolean!
+  workspace_id: ID!
+}
+
+input RunChatInput {
+  question: String!
+  workspace_id: ID
+  topK: Int
+  rerank: Boolean
+  session_id: ID!
+  stream: Boolean
+}
+
+type ChatChunk {
+  content: String
+  document_id: String
+  chunk_id: String
+  score: Float
+}
+
+type RunChatResponse {
+  status: String
+}
+
+type Document {
+  document_id: ID!
+  workspace_id: ID!
+  status: String
+  chunk_count: Int
+  document_type: String
+}
+
+type Session {
+  session_id: ID!
+  name: String
+  created_at: String
+  updated_at: String
+  messages: [Message!]
+}
+
+type Message @aws_iam
+  @aws_cognito_user_pools {
+  session_id: ID!
+  role: String
+  content: String
+  created_at: String
+  chunk_id: String
+  done: Boolean
+}
+
+input CreateSessionInput {
+  session_id: ID
+  name: String
+}
+
+input PublishMessageInput {
+  session_id: ID!
+  content: String!
+  role: String
+  chunk_id: String
+  done: Boolean
+  created_at: String
+}
+
+input GetUploadFileURLInput {
+  fileName: String!
+}
+
+input GetFileURLInput {
+  fileName: String!
+}
+
+type UploadFileURLResponse {
+  uploadUrl: String!
+  bucket: String!
+  key: String!
+}
+
+type FileURLResponse {
+  url: String!
+  bucket: String!
+  key: String!
+}
+
+type DeleteResult {
+  id: ID!
+  deleted: Boolean!
+}
+
+type Subscription {
+  receiveMessages(session_id: ID!): Message
+    @aws_subscribe(mutations: ["publishMessage"]) @aws_cognito_user_pools
+}

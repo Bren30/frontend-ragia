@@ -1,0 +1,21 @@
+/* Estilos para la página de Models */
+
+/* Cambiar el color del título "Models" a negro */
+.models-container h1,
+.models-container [class*="awsui_header"] h1,
+.models-container [class*="awsui-h1-sticky"],
+.models-container header h1 {
+  color: #000000 !important;
+}
+
+/* Asegurar que el texto del header sea negro */
+.models-container header[class*="awsui"],
+.models-container header[class*="awsui"] * {
+  color: #000000 !important;
+}
+
+/* Estilo específico para el variant awsui-h1-sticky */
+header[data-variant="awsui-h1-sticky"] h1,
+header[data-variant="awsui-h1-sticky"] {
+  color: #000000 !important;
+}

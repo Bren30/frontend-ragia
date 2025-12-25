@@ -1,0 +1,19 @@
+/* Styles for the Workspaces page */
+
+.workspaces-container h1,
+.workspaces-container [class*="awsui_header"] h1,
+.workspaces-container [class*="awsui-h1-sticky"],
+.workspaces-container header h1 {
+  color: #000000 !important;
+}
+
+/* Keep header text in black */
+.workspaces-container header[class*="awsui"],
+.workspaces-container header[class*="awsui"] * {
+  color: #000000 !important;
+}
+
+header[data-variant="awsui-h1-sticky"] h1,
+header[data-variant="awsui-h1-sticky"] {
+  color: #000000 !important;
+}

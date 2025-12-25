@@ -1,0 +1,45 @@
+/* Estilo para la barra de navegación principal */
+.awsui_top-navigation_k5dlb_1c946_145,
+.awsui_padding-box_k5dlb_1c946_177,
+.awsui_identity_k5dlb_1c946_214,
+.awsui_utilities_k5dlb_1c946_284,
+[class*="awsui_top-navigation"],
+[class*="awsui_padding-box"],
+[class*="awsui_identity"],
+[class*="awsui_utilities"] {
+  background-color: #014559 !important;
+}
+
+/* Estilo para los enlaces y texto */
+.awsui_identity-link_k5dlb_1c946_217,
+.awsui_title_k5dlb_1c946_253,
+[class*="awsui_identity-link"],
+[class*="awsui_title"] {
+  color: white !important;
+}
+
+/* Estilo para los botones y menús en la barra */
+.awsui_utility-wrapper_k5dlb_1c946_295,
+.awsui_button_m5h9f_1hxt9_145,
+[class*="awsui_utility-wrapper"],
+[class*="awsui_button"] {
+  background-color: #014559 !important;
+  color: white !important;
+}
+
+/* Asegurarse que los íconos sean blancos */
+.awsui_icon_m5h9f_1hxt9_243 svg path {
+  fill: white !important;
+  stroke: white !important;
+}
+
+/* Estilo para el menú desplegable */
+.awsui_dropdown_qwoo0_1nohd_153 {
+  background-color: white !important;
+  color: #000000 !important;
+}
+
+/* Color del texto en el menú desplegable */
+.awsui_description_sne0l_ulg38_202 {
+  color: #000000 !important;
+}

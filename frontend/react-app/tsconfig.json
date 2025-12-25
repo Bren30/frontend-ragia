@@ -1,0 +1,50 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "files": [
+    "src/app.tsx",
+    "src/main.tsx",
+    "src/layout.tsx",
+    "src/components/app-configured.tsx",
+    "src/components/base-app-layout.tsx",
+    "src/components/global-header.tsx",
+    "src/components/navigation-panel.tsx",
+    "src/common/app-context.ts",
+    "src/common/user-context.ts",
+    "src/common/constants.ts",
+    "src/common/types.ts",
+    "src/common/helpers/storage-helper.ts",
+    "src/common/hooks/use-on-follow.ts",
+    "src/common/hooks/use-navigation-panel-state.ts",
+    "src/pages/chatbot/playground/playground.tsx",
+    "src/pages/rag/workspaces/workspaces.tsx",
+    "src/pages/rag/workspace/workspace.tsx",
+    "src/pages/under-construction.tsx",
+    "src/pages/not-found.tsx",
+    "src/graphql/queries.ts",
+    "src/graphql/mutations.ts",
+    "src/graphql/operations.ts",
+    "src/API.ts",
+    "src/vite-env.d.ts"
+  ],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
